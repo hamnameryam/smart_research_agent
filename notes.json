@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "AI News Summary 21 Dec 2026",
+    "content": "**Latest AI & ML News (Dec 21 2026)**\n\n- **NeurIPS 2026 Highlights** – Over 9,000 studies presented at the NeurIPS machine‑learning conference in Sydney, with satellite meetings in Atlanta and Paris. Five key papers were spotlighted by *Nature*:\n  1. **GPT‑4.1 mini** and moral decision‑making in AI models.\n  2. **AI research agents** that tend to over‑interpret noise as genuine progress.\n  3. A new **watermarking technique** that protects factual consistency in generated text.\n  4. Findings on how **moral choices** differ when AI agents act in immersive video‑game scenarios versus text prompts.\n  5. Observations that many scientists still rely on older models, suggesting a need for broader access to cutting‑edge tools.\n\n- **Concept Explained** – The core technology behind many of these advances is **Generative AI** (GenAI). According to Wikipedia, GenAI uses generative models—often large language models based on the transformer architecture—to produce new data (text, images, audio, code) from learned patterns. It powers chatbots like ChatGPT, Claude, and code generators, and underpins recent breakthroughs in moral reasoning, watermarking, and agent‑based experimentation.\n\n- **Days left in the month** – 10 days remaining until the end of December 2026.\n\n**Sources**\n- https://www.nature.com/articles/d41586-026-04106-8\n- https://en.wikipedia.org/wiki/Generative_AI\n",
+    "created": "2026-12-21 18:34"
+  },
+  {
+    "id": 2,
+    "title": "Transformer explanation",
+    "content": "**News**: No recent news retrieved. **Concept**: Transformers are deep learning models based on multi‑head self‑attention, introduced in \"Attention Is All You Need\" (2017). They process tokens in parallel, use positional encodings, and allow large‑scale language model training. **Days left**: 10 days.",
+    "created": "2026-12-21 18:37"
+  }
+]
